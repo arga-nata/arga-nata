@@ -7,7 +7,7 @@
 
 ### 💻 **Tech Stack & Environment**
 
-  <img src="https://skillicons.dev/icons?i=php,html,css,mysql,git,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=php,html,css,mysql,git,linux,vscode,postman" />
 
 <img src="line.svg" width="100%" />
 
